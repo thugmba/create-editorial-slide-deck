@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editorial Slide Deck"
+  short_description: "Create polished animated HTML presentation decks"
+  default_prompt: "Use $create-editorial-slide-deck to turn this Markdown document into a polished interactive HTML presentation."
